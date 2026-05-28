@@ -1,0 +1,9 @@
+{
+    "Service": "/ZSKF2511/Services/DEST_SAM2511_ONLINE_PPROP.service",
+    "_Type": "Action.Type.OfflineOData.Upload",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnSuccess": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/DownloadStartedMessage.action",
+    "OnFailure": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/SyncFailureMessage.action"
+}

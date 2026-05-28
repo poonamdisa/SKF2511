@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/SKF2511/SAPAssetManager/.build/SAPAssetManager/.build/uploadBundle.zip

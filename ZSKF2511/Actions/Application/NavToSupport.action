@@ -1,0 +1,6 @@
+{
+    "ModalPage": true,
+    "NavigationType": "Cross",
+    "PageToOpen": "/ZSKF2511/Pages/Application/Support.page",
+    "_Type": "Action.Type.Navigation"
+}

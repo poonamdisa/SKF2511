@@ -1,0 +1,59 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "Base",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.eu20-001.hana.ondemand.com",
+		"Organization": "55376be8-17b3-43d3-8c8b-cfb5e168d25a",
+		"Space": "1af56d56-c1d2-464b-8af4-a337fcbfb720",
+		"Deploy": {
+			"Description": "",
+			"WebClient": {
+				"Runtime": "",
+				"URL": ""
+			},
+			"Destination": [
+				{
+					"CF": "",
+					"MDK": "DEST_SAM2511_ONLINE_PPROP",
+					"URL": ""
+				}
+			]
+		}
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.eu20.hana.ondemand.com/cockpit/v1/org/55376be8-17b3-43d3-8c8b-cfb5e168d25a/space/1af56d56-c1d2-464b-8af4-a337fcbfb720/",
+		"AppId": "SAM2511",
+		"Destination": [
+			"AIProxyAPI",
+			"DEST_SAM2511_ONLINE_PPROP",
+			"DEST_SAM2511_PPROP"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=SAM2511&ClientId=64c2818c-6900-4b12-a05c-b1bb4ac6f72b&SapCloudPlatformEndpoint=https://skf-model-company-skf-dev-space-sam2511.cfapps.eu20-001.hana.ondemand.com&AuthorizationEndpointUrl=https://skf-model-company-skf-dev-space-sam2511.cfapps.eu20-001.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://skf-model-company-skf-dev-space-sam2511.cfapps.eu20-001.hana.ondemand.com&TokenUrl=https://skf-model-company-skf-dev-space-sam2511.cfapps.eu20-001.hana.ondemand.com/oauth2/api/v1/token"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	},
+	"autoDeployToMSAfterCreation": {
+		"revision": "4"
+	}
+}

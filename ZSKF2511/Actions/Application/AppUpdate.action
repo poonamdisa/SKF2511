@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/ZSKF2511/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/ZSKF2511/Rules/Application/AppUpdateSuccess.js"
+}

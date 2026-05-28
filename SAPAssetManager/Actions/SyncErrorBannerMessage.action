@@ -1,0 +1,8 @@
+{
+    "Message": "/SAPAssetManager/Rules/Sync/OnlineSyncError.js",
+    "Duration": 9999,
+    "Animated": true,
+    "DismissBannerOnAction": true,
+    "Semantic": "Tint",
+    "_Type": "Action.Type.BannerMessage"
+}

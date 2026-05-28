@@ -1,0 +1,483 @@
+{
+    "Service": "/ZSKF2511/Services/DEST_SAM2511_ONLINE_PPROP.service",
+    "DefiningRequests": [{
+            "Name": "AddressCommunications",
+            "Query": "AddressCommunications"
+        },
+        {
+            "Name": "Addresses",
+            "Query": "Addresses"
+        },
+        {
+            "Name": "AddressGeocodes",
+            "Query": "AddressGeocodes"
+        },
+        {
+            "Name": "AppParameters",
+            "Query": "AppParameters"
+        },
+        {
+            "Name": "BOMHeaders",
+            "Query": "BOMHeaders"
+        },
+        {
+            "Name": "BOMItems",
+            "Query": "BOMItems"
+        },
+        {
+            "Name": "BusinessPartners",
+            "Query": "BusinessPartners"
+        },
+        {
+            "Name": "Characteristics",
+            "Query": "Characteristics"
+        },
+        {
+            "Name": "ClassCharacteristics",
+            "Query": "ClassCharacteristics"
+        },
+        {
+            "Name": "ClassCharacteristicValues",
+            "Query": "ClassCharacteristicValues"
+        },
+        {
+            "Name": "ClassDefinitions",
+            "Query": "ClassDefinitions"
+        },
+        {
+            "Name": "DigitalSignatureCommit",
+            "Query": "DigitalSignatureCommit"
+        },
+        {
+            "Name": "Documents",
+            "Query": "Documents"
+        },
+        {
+            "Name": "EquipmentBOMs",
+            "Query": "EquipmentBOMs"
+        },
+        {
+            "Name": "EquipmentClassCharValues",
+            "Query": "EquipmentClassCharValues"
+        },
+        {
+            "Name": "EquipmentClasses",
+            "Query": "EquipmentClasses"
+        },
+        {
+            "Name": "EquipmentDocuments",
+            "Query": "EquipmentDocuments"
+        },
+        {
+            "Name": "EquipmentGeometries",
+            "Query": "EquipmentGeometries"
+        },
+        {
+            "Name": "EquipmentLongTexts",
+            "Query": "EquipmentLongTexts"
+        },
+        {
+            "Name": "EquipmentPartners",
+            "Query": "EquipmentPartners"
+        },
+        {
+            "Name": "Equipments",
+            "Query": "Equipments"
+        },
+        {
+            "Name": "EquipmentSerialNumbers",
+            "Query": "EquipmentSerialNumbers"
+        },
+        {
+            "Name": "EquipmentSystemStatuses",
+            "Query": "EquipmentSystemStatuses"
+        },
+        {
+            "Name": "EquipmentUserStatuses",
+            "Query": "EquipmentUserStatuses"
+        },
+        {
+            "Name": "EquipmentWarranties",
+            "Query": "EquipmentWarranties"
+        },
+        {
+            "Name": "EquipmentWarrantyLongTexts",
+            "Query": "EquipmentWarrantyLongTexts"
+        },
+        {
+            "Name": "FuncLocClassCharValues",
+            "Query": "FuncLocClassCharValues"
+        },
+        {
+            "Name": "FuncLocClasses",
+            "Query": "FuncLocClasses"
+        },
+        {
+            "Name": "FuncLocDocuments",
+            "Query": "FuncLocDocuments"
+        },
+        {
+            "Name": "FuncLocGeometries",
+            "Query": "FuncLocGeometries"
+        },
+        {
+            "Name": "FuncLocLongTexts",
+            "Query": "FuncLocLongTexts"
+        },
+        {
+            "Name": "FuncLocPartners",
+            "Query": "FuncLocPartners"
+        },
+        {
+            "Name": "FuncLocSystemStatuses",
+            "Query": "FuncLocSystemStatuses"
+        },
+        {
+            "Name": "FuncLocUserStatuses",
+            "Query": "FuncLocUserStatuses"
+        },
+        {
+            "Name": "FunctionalLocationBOMs",
+            "Query": "FunctionalLocationBOMs"
+        },
+        {
+            "Name": "FunctionalLocations",
+            "Query": "FunctionalLocations"
+        },
+        {
+            "Name": "Geometries",
+            "Query": "Geometries"
+        },
+        {
+            "Name": "GISMapParameters",
+            "Query": "GISMapParameters"
+        },
+        {
+            "Name": "GlobalParameters",
+            "Query": "GlobalParameters"
+        },
+        {
+            "Name": "InitialSyncRequests",
+            "Query": "InitialSyncRequests"
+        },
+        {
+            "Name": "InventoryObjectItems",
+            "Query": "InventoryObjectItems"
+        },
+        {
+            "Name": "InventoryObjects",
+            "Query": "InventoryObjects"
+        },
+        {
+            "Name": "LastSyncDetails",
+            "Query": "LastSyncDetails"
+        },
+        {
+            "Name": "MaterialBatches",
+            "Query": "MaterialBatches"
+        },
+        {
+            "Name": "MaterialBatchStockSet",
+            "Query": "MaterialBatchStockSet"
+        },
+        {
+            "Name": "MaterialBOMs",
+            "Query": "MaterialBOMs"
+        },
+        {
+            "Name": "MaterialPlants",
+            "Query": "MaterialPlants"
+        },
+        {
+            "Name": "MaterialProjectStocks",
+            "Query": "MaterialProjectStocks"
+        },
+        {
+            "Name": "Materials",
+            "Query": "Materials"
+        },
+        {
+            "Name": "MaterialSLocs",
+            "Query": "MaterialSLocs"
+        },
+        {
+            "Name": "MaterialUOMs",
+            "Query": "MaterialUOMs"
+        },
+        {
+            "Name": "MaterialVendorConsignmentStocks",
+            "Query": "MaterialVendorConsignmentStocks"
+        },
+        {
+            "Name": "MeasurementDocumentLongTexts",
+            "Query": "MeasurementDocumentLongTexts"
+        },
+        {
+            "Name": "MeasurementDocuments",
+            "Query": "MeasurementDocuments"
+        },
+        {
+            "Name": "MeasuringPoints",
+            "Query": "MeasuringPoints"
+        },
+        {
+            "Name": "MeasuringPointTexts",
+            "Query": "MeasuringPointTexts"
+        },
+        {
+            "Name": "MobileClientSynchronizationSessions",
+            "Query": "MobileClientSynchronizationSessions"
+        },
+        {
+            "Name": "ModifiedEntities",
+            "Query": "ModifiedEntities"
+        },
+        {
+            "Name": "NotifActivityLongTexts",
+            "Query": "NotifActivityLongTexts"
+        },
+        {
+            "Name": "NotifDocuments",
+            "Query": "NotifDocuments"
+        },
+        {
+            "Name": "NotifGeometries",
+            "Query": "NotifGeometries"
+        },
+        {
+            "Name": "NotifHeaderLongTexts",
+            "Query": "NotifHeaderLongTexts"
+        },
+        {
+            "Name": "NotificationActivities",
+            "Query": "NotificationActivities"
+        },
+        {
+            "Name": "NotificationHeaders",
+            "Query": "NotificationHeaders"
+        },
+        {
+            "Name": "NotificationItemActivities",
+            "Query": "NotificationItemActivities"
+        },
+        {
+            "Name": "NotificationItemCauses",
+            "Query": "NotificationItemCauses"
+        },
+        {
+            "Name": "NotificationItems",
+            "Query": "NotificationItems"
+        },
+        {
+            "Name": "NotificationItemTasks",
+            "Query": "NotificationItemTasks"
+        },
+        {
+            "Name": "NotificationPartners",
+            "Query": "NotificationPartners"
+        },
+        {
+            "Name": "NotificationSales",
+            "Query": "NotificationSales"
+        },
+        {
+            "Name": "NotificationTasks",
+            "Query": "NotificationTasks"
+        },
+        {
+            "Name": "NotifItemActivityLongTexts",
+            "Query": "NotifItemActivityLongTexts"
+        },
+        {
+            "Name": "NotifItemCauseLongTexts",
+            "Query": "NotifItemCauseLongTexts"
+        },
+        {
+            "Name": "NotifItemLongTexts",
+            "Query": "NotifItemLongTexts"
+        },
+        {
+            "Name": "NotifItemTaskLongTexts",
+            "Query": "NotifItemTaskLongTexts"
+        },
+        {
+            "Name": "NotifTaskLongTexts",
+            "Query": "NotifTaskLongTexts"
+        },
+        {
+            "Name": "OauthTokens",
+            "Query": "OauthTokens"
+        },
+        {
+            "Name": "PersonaFeatureEntityLinks",
+            "Query": "PersonaFeatureEntityLinks"
+        },
+        {
+            "Name": "PhysicalInventoryDocHeaders",
+            "Query": "PhysicalInventoryDocHeaders"
+        },
+        {
+            "Name": "PhysicalInventoryDocItems",
+            "Query": "PhysicalInventoryDocItems"
+        },
+        {
+            "Name": "PhysicalInventoryDocItemSerials",
+            "Query": "PhysicalInventoryDocItemSerials"
+        },
+        {
+            "Name": "Plants",
+            "Query": "Plants"
+        },
+        {
+            "Name": "StorageLocations",
+            "Query": "StorageLocations"
+        },
+        {
+            "Name": "TOTPDevices",
+            "Query": "TOTPDevices"
+        },
+        {
+            "Name": "TOTPDeviceValidates",
+            "Query": "TOTPDeviceValidates"
+        },
+        {
+            "Name": "UserFeatures",
+            "Query": "UserFeatures"
+        },
+        {
+            "Name": "UserLocations",
+            "Query": "UserLocations"
+        },
+        {
+            "Name": "UserPersonas",
+            "Query": "UserPersonas"
+        },
+        {
+            "Name": "UserPreferences",
+            "Query": "UserPreferences"
+        },
+        {
+            "Name": "UserSyncGroupDetails",
+            "Query": "UserSyncGroupDetails"
+        },
+        {
+            "Name": "UserSystemInfos",
+            "Query": "UserSystemInfos"
+        },
+        {
+            "Name": "WarehouseGoodsReceipts",
+            "Query": "WarehouseGoodsReceipts"
+        },
+        {
+            "Name": "WarehouseInboundDeliveries",
+            "Query": "WarehouseInboundDeliveries"
+        },
+        {
+            "Name": "WarehouseInboundDeliveryItems",
+            "Query": "WarehouseInboundDeliveryItems"
+        },
+        {
+            "Name": "WarehouseOrders",
+            "Query": "WarehouseOrders"
+        },
+        {
+            "Name": "WarehousePhysicalInventories",
+            "Query": "WarehousePhysicalInventories"
+        },
+        {
+            "Name": "WarehousePhysicalInventoryItems",
+            "Query": "WarehousePhysicalInventoryItems"
+        },
+        {
+            "Name": "WarehousePhysicalInventoryItemSerials",
+            "Query": "WarehousePhysicalInventoryItemSerials"
+        },
+        {
+            "Name": "WarehouseResources",
+            "Query": "WarehouseResources"
+        },
+        {
+            "Name": "WarehouseTasks",
+            "Query": "WarehouseTasks"
+        },
+        {
+            "Name": "WorkOrderComponentLongTexts",
+            "Query": "WorkOrderComponentLongTexts"
+        },
+        {
+            "Name": "WorkOrderComponentMatDocs",
+            "Query": "WorkOrderComponentMatDocs"
+        },
+        {
+            "Name": "WorkOrderComponents",
+            "Query": "WorkOrderComponents"
+        },
+        {
+            "Name": "WorkOrderDocuments",
+            "Query": "WorkOrderDocuments"
+        },
+        {
+            "Name": "WorkOrderGeometries",
+            "Query": "WorkOrderGeometries"
+        },
+        {
+            "Name": "WorkOrderHeaderLongTexts",
+            "Query": "WorkOrderHeaderLongTexts"
+        },
+        {
+            "Name": "WorkOrderHeaders",
+            "Query": "WorkOrderHeaders"
+        },
+        {
+            "Name": "WorkOrderObjectLists",
+            "Query": "WorkOrderObjectLists"
+        },
+        {
+            "Name": "WorkOrderOperationCapacityRequirements",
+            "Query": "WorkOrderOperationCapacityRequirements"
+        },
+        {
+            "Name": "WorkOrderOperationLongTexts",
+            "Query": "WorkOrderOperationLongTexts"
+        },
+        {
+            "Name": "WorkOrderOperations",
+            "Query": "WorkOrderOperations"
+        },
+        {
+            "Name": "WorkOrderPartners",
+            "Query": "WorkOrderPartners"
+        },
+        {
+            "Name": "WorkOrderSales",
+            "Query": "WorkOrderSales"
+        },
+        {
+            "Name": "WorkOrderSubOperations",
+            "Query": "WorkOrderSubOperations"
+        },
+        {
+            "Name": "WorkOrderSubOpLongTexts",
+            "Query": "WorkOrderSubOpLongTexts"
+        },
+        {
+            "Name": "WorkOrderToolLongTexts",
+            "Query": "WorkOrderToolLongTexts"
+        },
+        {
+            "Name": "WorkOrderTools",
+            "Query": "WorkOrderTools"
+        },
+        {
+            "Name": "WorkOrderTransfers",
+            "Query": "WorkOrderTransfers"
+        }
+    ],
+    "_Type": "Action.Type.ODataService.Initialize",
+    "ShowActivityIndicator": true,
+    "ActivityIndicatorText": "Downloading...",
+    "ActionResult": {
+        "_Name": "init"
+    },
+    "OnFailure": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/InitializeOfflineFailureMessage.action"
+}

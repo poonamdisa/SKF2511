@@ -1,0 +1,64 @@
+{
+	"_Type": "Page",
+	"_Name": "PRTEquipmentDetailsPage",
+	"Caption": "/SAPAssetManager/Rules/Operations/PRT/PRTEquipmentDetailsCaption.js",
+	"ActionBar": {
+		"_Name": "PRTEquipmentDetails",
+        "Items": [
+            {
+                "Position": "Right",
+				"_Name": "Edit",
+                "Icon": "sap-icon://edit",
+				"Caption": "$(L,edit)",
+                "OnPress": "/SAPAssetManager/Rules/WorkOrders/Operations/PRT/PRTEquipmentUpdateNav.js",
+				"Visible": "/SAPAssetManager/Rules/UserAuthorizations/WorkOrders/EnableWorkOrderEdit.js"
+            },
+			"/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderOperations/PRT/PRTAddNoteActionBarItem.fragment"
+        ]
+    },
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "PRTEquipmentDetailsSectionedTable",
+			"Sections": [
+				{
+					"_Type": "Section.Type.KeyValue",
+					"_Name": "PRTEquipmentDetailsSection",
+					"Header": {
+						"Caption": "$(L,equipment_details)"
+					},
+					"KeyAndValues": [
+						{
+							"_Name": "Description",
+							"KeyName": "$(L,description)",
+							"Value": "/SAPAssetManager/Rules/Operations/PRT/PRTDescriptionValue.js"
+						},
+						{
+							"_Name": "UsageValue",
+							"KeyName": "$(L,usage)",
+							"Value": "/SAPAssetManager/Rules/Operations/PRT/PRTUsageValue.js"
+						},
+						{
+							"_Name": "ControlKey",
+							"KeyName": "$(L,control_key)",
+							"Value": "/SAPAssetManager/Rules/Operations/PRT/PRTPlantValue.js"
+						},
+						{
+							"_Name": "ItemNum",
+							"KeyName": "$(L,item_number)",
+							"Value": "/SAPAssetManager/Rules/Operations/PRT/PRTItemValue.js"
+						},{
+							"_Name": "MyEquipSerialNumber.SerialNumber",
+							"KeyName": "$(L,serial_number)",
+							"Value": "/SAPAssetManager/Rules/Operations/PRT/PRTSerialNumberValue.js"
+						}
+					]
+				},
+				{
+                    "_Type": "Fragment",
+					"Fragment": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderOperations/PRT/PRTNotesSection.fragment"
+                }
+			]
+		}
+	]
+}

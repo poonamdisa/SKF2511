@@ -1,0 +1,5 @@
+{
+    "ModalPage": true,
+    "PageToOpen": "/ZSKF2511/Pages/Application/About.page",
+    "_Type": "Action.Type.Navigation"
+}

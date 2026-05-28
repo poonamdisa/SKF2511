@@ -1,0 +1,10 @@
+{
+    "_Type": "Action.Type.OfflineOData.Close",
+    "Service": "/ZSKF2511/Services/DEST_SAM2511_ONLINE_PPROP.service",
+    "Force": true,
+    "ActionResult": {
+        "_Name": "close"
+    },
+    "OnSuccess": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/CloseOfflineSuccessMessage.action",
+    "OnFailure": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/CloseOfflineFailureMessage.action"
+}

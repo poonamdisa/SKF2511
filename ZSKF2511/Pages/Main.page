@@ -1,0 +1,1027 @@
+{
+	"Controls": [
+		{
+			"FilterFeedbackBar": {
+				"ShowAllFilters": false,
+				"_Type": "Control.Type.FilterFeedbackBar"
+			},
+			"_Name": "SectionedTable0",
+			"_Type": "Control.Type.SectionedTable",
+			"Sections": [
+				{
+					"_Type": "Section.Type.ButtonTable",
+					"_Name": "SectionButtonTable1_DEST_SAM2511_ONLINE_PPROP",
+					"Header": {
+						"_Name": "SectionHeader_DEST_SAM2511_ONLINE_PPROP",
+						"AccessoryType": "None",
+						"UseTopPadding": true,
+						"Caption": "DEST_SAM2511_ONLINE_PPROP",
+						"Items": [
+							{
+								"_Type": "SectionHeaderItem.Type.Label",
+								"_Name": "SectionHeaderItemTypeLabel_DEST_SAM2511_ONLINE_PPROP",
+								"Visible": true,
+								"Position": "Left",
+								"Title": "DEST_SAM2511_ONLINE_PPROP"
+							},
+							{
+								"_Type": "SectionHeaderItem.Type.Button",
+								"_Name": "SectionHeaderItemTypeButton_DEST_SAM2511_ONLINE_PPROP",
+								"Title": "Sync",
+								"ButtonType": "Text",
+								"Semantic": "Tint",
+								"ImagePosition": "Leading",
+								"Visible": true,
+								"Enabled": true,
+								"Position": "Right",
+								"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Service/SyncStartedMessage.action"
+							}
+						],
+						"_Type": "SectionCommon.Type.Header"
+					},
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false
+					},
+					"Separators": {
+						"TopSectionSeparator": false,
+						"BottomSectionSeparator": true,
+						"HeaderSeparator": true,
+						"FooterSeparator": true,
+						"ControlSeparator": true
+					},
+					"Buttons": [
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/AddressCommunications/NavToAddressCommunications_List.action",
+							"Alignment": "Center",
+							"Title": "AddressCommunications",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Addresses/NavToAddresses_List.action",
+							"Alignment": "Center",
+							"Title": "Addresses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/AddressGeocodes/NavToAddressGeocodes_List.action",
+							"Alignment": "Center",
+							"Title": "AddressGeocodes",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/AppParameters/NavToAppParameters_List.action",
+							"Alignment": "Center",
+							"Title": "AppParameters",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/BOMHeaders/NavToBOMHeaders_List.action",
+							"Alignment": "Center",
+							"Title": "BOMHeaders",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/BOMItems/NavToBOMItems_List.action",
+							"Alignment": "Center",
+							"Title": "BOMItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/BusinessPartners/NavToBusinessPartners_List.action",
+							"Alignment": "Center",
+							"Title": "BusinessPartners",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Characteristics/NavToCharacteristics_List.action",
+							"Alignment": "Center",
+							"Title": "Characteristics",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/ClassCharacteristics/NavToClassCharacteristics_List.action",
+							"Alignment": "Center",
+							"Title": "ClassCharacteristics",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/ClassCharacteristicValues/NavToClassCharacteristicValues_List.action",
+							"Alignment": "Center",
+							"Title": "ClassCharacteristicValues",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/ClassDefinitions/NavToClassDefinitions_List.action",
+							"Alignment": "Center",
+							"Title": "ClassDefinitions",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/DigitalSignatureCommit/NavToDigitalSignatureCommit_List.action",
+							"Alignment": "Center",
+							"Title": "DigitalSignatureCommit",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Documents/NavToDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "Documents",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentBOMs/NavToEquipmentBOMs_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentBOMs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentClassCharValues/NavToEquipmentClassCharValues_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentClassCharValues",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentClasses/NavToEquipmentClasses_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentClasses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentDocuments/NavToEquipmentDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentDocuments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentGeometries/NavToEquipmentGeometries_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentGeometries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentLongTexts/NavToEquipmentLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentPartners/NavToEquipmentPartners_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentPartners",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Equipments/NavToEquipments_List.action",
+							"Alignment": "Center",
+							"Title": "Equipments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentSerialNumbers/NavToEquipmentSerialNumbers_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentSerialNumbers",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentSystemStatuses/NavToEquipmentSystemStatuses_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentSystemStatuses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentUserStatuses/NavToEquipmentUserStatuses_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentUserStatuses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentWarranties/NavToEquipmentWarranties_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentWarranties",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/EquipmentWarrantyLongTexts/NavToEquipmentWarrantyLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "EquipmentWarrantyLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocClassCharValues/NavToFuncLocClassCharValues_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocClassCharValues",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocClasses/NavToFuncLocClasses_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocClasses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocDocuments/NavToFuncLocDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocDocuments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocGeometries/NavToFuncLocGeometries_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocGeometries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocLongTexts/NavToFuncLocLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocPartners/NavToFuncLocPartners_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocPartners",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocSystemStatuses/NavToFuncLocSystemStatuses_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocSystemStatuses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FuncLocUserStatuses/NavToFuncLocUserStatuses_List.action",
+							"Alignment": "Center",
+							"Title": "FuncLocUserStatuses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FunctionalLocationBOMs/NavToFunctionalLocationBOMs_List.action",
+							"Alignment": "Center",
+							"Title": "FunctionalLocationBOMs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/FunctionalLocations/NavToFunctionalLocations_List.action",
+							"Alignment": "Center",
+							"Title": "FunctionalLocations",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Geometries/NavToGeometries_List.action",
+							"Alignment": "Center",
+							"Title": "Geometries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/GISMapParameters/NavToGISMapParameters_List.action",
+							"Alignment": "Center",
+							"Title": "GISMapParameters",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/GlobalParameters/NavToGlobalParameters_List.action",
+							"Alignment": "Center",
+							"Title": "GlobalParameters",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/InitialSyncRequests/NavToInitialSyncRequests_List.action",
+							"Alignment": "Center",
+							"Title": "InitialSyncRequests",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/InventoryObjectItems/NavToInventoryObjectItems_List.action",
+							"Alignment": "Center",
+							"Title": "InventoryObjectItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/InventoryObjects/NavToInventoryObjects_List.action",
+							"Alignment": "Center",
+							"Title": "InventoryObjects",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/LastSyncDetails/NavToLastSyncDetails_List.action",
+							"Alignment": "Center",
+							"Title": "LastSyncDetails",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialBatches/NavToMaterialBatches_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialBatches",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialBatchStockSet/NavToMaterialBatchStockSet_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialBatchStockSet",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialBOMs/NavToMaterialBOMs_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialBOMs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialPlants/NavToMaterialPlants_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialPlants",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialProjectStocks/NavToMaterialProjectStocks_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialProjectStocks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Materials/NavToMaterials_List.action",
+							"Alignment": "Center",
+							"Title": "Materials",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialSLocs/NavToMaterialSLocs_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialSLocs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialUOMs/NavToMaterialUOMs_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialUOMs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MaterialVendorConsignmentStocks/NavToMaterialVendorConsignmentStocks_List.action",
+							"Alignment": "Center",
+							"Title": "MaterialVendorConsignmentStocks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MeasurementDocumentLongTexts/NavToMeasurementDocumentLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "MeasurementDocumentLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MeasurementDocuments/NavToMeasurementDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "MeasurementDocuments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MeasuringPoints/NavToMeasuringPoints_List.action",
+							"Alignment": "Center",
+							"Title": "MeasuringPoints",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MeasuringPointTexts/NavToMeasuringPointTexts_List.action",
+							"Alignment": "Center",
+							"Title": "MeasuringPointTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/MobileClientSynchronizationSessions/NavToMobileClientSynchronizationSessions_List.action",
+							"Alignment": "Center",
+							"Title": "MobileClientSynchronizationSessions",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/ModifiedEntities/NavToModifiedEntities_List.action",
+							"Alignment": "Center",
+							"Title": "ModifiedEntities",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifActivityLongTexts/NavToNotifActivityLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifActivityLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifDocuments/NavToNotifDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "NotifDocuments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifGeometries/NavToNotifGeometries_List.action",
+							"Alignment": "Center",
+							"Title": "NotifGeometries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifHeaderLongTexts/NavToNotifHeaderLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifHeaderLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationActivities/NavToNotificationActivities_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationActivities",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationHeaders/NavToNotificationHeaders_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationHeaders",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationItemActivities/NavToNotificationItemActivities_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationItemActivities",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationItemCauses/NavToNotificationItemCauses_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationItemCauses",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationItems/NavToNotificationItems_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationItemTasks/NavToNotificationItemTasks_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationItemTasks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationPartners/NavToNotificationPartners_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationPartners",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationSales/NavToNotificationSales_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationSales",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotificationTasks/NavToNotificationTasks_List.action",
+							"Alignment": "Center",
+							"Title": "NotificationTasks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifItemActivityLongTexts/NavToNotifItemActivityLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifItemActivityLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifItemCauseLongTexts/NavToNotifItemCauseLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifItemCauseLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifItemLongTexts/NavToNotifItemLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifItemLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifItemTaskLongTexts/NavToNotifItemTaskLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifItemTaskLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/NotifTaskLongTexts/NavToNotifTaskLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "NotifTaskLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/OauthTokens/NavToOauthTokens_List.action",
+							"Alignment": "Center",
+							"Title": "OauthTokens",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/PersonaFeatureEntityLinks/NavToPersonaFeatureEntityLinks_List.action",
+							"Alignment": "Center",
+							"Title": "PersonaFeatureEntityLinks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/PhysicalInventoryDocHeaders/NavToPhysicalInventoryDocHeaders_List.action",
+							"Alignment": "Center",
+							"Title": "PhysicalInventoryDocHeaders",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/PhysicalInventoryDocItems/NavToPhysicalInventoryDocItems_List.action",
+							"Alignment": "Center",
+							"Title": "PhysicalInventoryDocItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/PhysicalInventoryDocItemSerials/NavToPhysicalInventoryDocItemSerials_List.action",
+							"Alignment": "Center",
+							"Title": "PhysicalInventoryDocItemSerials",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/Plants/NavToPlants_List.action",
+							"Alignment": "Center",
+							"Title": "Plants",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/StorageLocations/NavToStorageLocations_List.action",
+							"Alignment": "Center",
+							"Title": "StorageLocations",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/TOTPDevices/NavToTOTPDevices_List.action",
+							"Alignment": "Center",
+							"Title": "TOTPDevices",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/TOTPDeviceValidates/NavToTOTPDeviceValidates_List.action",
+							"Alignment": "Center",
+							"Title": "TOTPDeviceValidates",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserFeatures/NavToUserFeatures_List.action",
+							"Alignment": "Center",
+							"Title": "UserFeatures",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserLocations/NavToUserLocations_List.action",
+							"Alignment": "Center",
+							"Title": "UserLocations",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserPersonas/NavToUserPersonas_List.action",
+							"Alignment": "Center",
+							"Title": "UserPersonas",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserPreferences/NavToUserPreferences_List.action",
+							"Alignment": "Center",
+							"Title": "UserPreferences",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserSyncGroupDetails/NavToUserSyncGroupDetails_List.action",
+							"Alignment": "Center",
+							"Title": "UserSyncGroupDetails",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/UserSystemInfos/NavToUserSystemInfos_List.action",
+							"Alignment": "Center",
+							"Title": "UserSystemInfos",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseGoodsReceipts/NavToWarehouseGoodsReceipts_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseGoodsReceipts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseInboundDeliveries/NavToWarehouseInboundDeliveries_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseInboundDeliveries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseInboundDeliveryItems/NavToWarehouseInboundDeliveryItems_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseInboundDeliveryItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseOrders/NavToWarehouseOrders_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseOrders",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehousePhysicalInventories/NavToWarehousePhysicalInventories_List.action",
+							"Alignment": "Center",
+							"Title": "WarehousePhysicalInventories",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehousePhysicalInventoryItems/NavToWarehousePhysicalInventoryItems_List.action",
+							"Alignment": "Center",
+							"Title": "WarehousePhysicalInventoryItems",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehousePhysicalInventoryItemSerials/NavToWarehousePhysicalInventoryItemSerials_List.action",
+							"Alignment": "Center",
+							"Title": "WarehousePhysicalInventoryItemSerials",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseResources/NavToWarehouseResources_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseResources",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WarehouseTasks/NavToWarehouseTasks_List.action",
+							"Alignment": "Center",
+							"Title": "WarehouseTasks",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderComponentLongTexts/NavToWorkOrderComponentLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderComponentLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderComponentMatDocs/NavToWorkOrderComponentMatDocs_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderComponentMatDocs",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderComponents/NavToWorkOrderComponents_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderComponents",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderDocuments/NavToWorkOrderDocuments_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderDocuments",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderGeometries/NavToWorkOrderGeometries_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderGeometries",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderHeaderLongTexts/NavToWorkOrderHeaderLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderHeaderLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderHeaders/NavToWorkOrderHeaders_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderHeaders",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderObjectLists/NavToWorkOrderObjectLists_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderObjectLists",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderOperationCapacityRequirements/NavToWorkOrderOperationCapacityRequirements_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderOperationCapacityRequirements",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderOperationLongTexts/NavToWorkOrderOperationLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderOperationLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderOperations/NavToWorkOrderOperations_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderOperations",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderPartners/NavToWorkOrderPartners_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderPartners",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderSales/NavToWorkOrderSales_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderSales",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderSubOperations/NavToWorkOrderSubOperations_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderSubOperations",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderSubOpLongTexts/NavToWorkOrderSubOpLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderSubOpLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderToolLongTexts/NavToWorkOrderToolLongTexts_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderToolLongTexts",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderTools/NavToWorkOrderTools_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderTools",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						},
+						{
+							"OnPress": "/ZSKF2511/Actions/DEST_SAM2511_ONLINE_PPROP/WorkOrderTransfers/NavToWorkOrderTransfers_List.action",
+							"Alignment": "Center",
+							"Title": "WorkOrderTransfers",
+							"ButtonType": "Text",
+							"Semantic": "Tint",
+							"_Type": "ButtonTable.Type.Button"
+						}
+					],
+					"Layout": {
+						"LayoutType": "Vertical",
+						"HorizontalAlignment": "Leading"
+					}
+				}
+			]
+		}
+	],
+	"_Name": "Main",
+	"_Type": "Page",
+	"ActionBar": {
+		"Items": [
+			{
+				"_Name": "ActionBarItem0",
+				"Caption": "User Menu",
+				"Icon": "sap-icon://customer",
+				"Position": "Right",
+				"IsIconCircular": false,
+				"Visible": true,
+				"OnPress": "/ZSKF2511/Actions/Application/UserMenuPopover.action",
+				"_Type": "Control.Type.ActionBarItem"
+			}
+		],
+		"_Name": "ActionBar1",
+		"Caption": "Main",
+		"PreferredCaptionSize": "Large",
+		"_Type": "Control.Type.ActionBar"
+	}
+}
