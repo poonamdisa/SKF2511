@@ -1,4 +1,14 @@
 {
 	"ProjectName": "ZSKF2511",
-	"ApplicationName": "ZSKF2511"
+	"ApplicationName": "ZSKF2511",
+	"IntegrationPoints": [
+		{
+			"Source": "/ZSKF2511/Pages/WorkOrders/WorkOrderFilter.page",
+			"Target": "/SAPAssetManager/Pages/WorkOrders/WorkOrderFilter.page"
+		},
+		{
+			"Source": "/ZSKF2511/Rules/WorkOrders/WorkOrderListFilterResults.js",
+			"Target": "/SAPAssetManager/Rules/WorkOrders/WorkOrderListFilterResults.js"
+		}
+	]
 }
